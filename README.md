@@ -64,4 +64,7 @@ Türkiye'de okuyan 10. sınıf bir lise öğrencisiyim. Yazılım mühendisliği
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 <img src="https://img.shields.io/badge/Windows%2011-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11" />
 
+[![Instagram](https://img.shields.io/badge/Instagram-bescocukluomer-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bescocukluomer/)
+
+
 </div>
